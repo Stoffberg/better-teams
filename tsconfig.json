@@ -11,9 +11,8 @@
     "resolveJsonModule": true,
     "sourceMap": true,
     "moduleResolution": "bundler",
-    "baseUrl": ".",
     "jsx": "react-jsx",
-    "types": ["vitest/globals", "@testing-library/jest-dom", "node"],
+    "types": ["vitest/globals", "@testing-library/jest-dom/vitest", "node"],
     "paths": {
       "@better-teams/app/*": ["./packages/app/src/*"],
       "@better-teams/core": ["./packages/core/src/index.ts"],
