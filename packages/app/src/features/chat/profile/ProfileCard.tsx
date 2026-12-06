@@ -431,7 +431,7 @@ export function ProfileTrigger({
         <span
           className={cn(
             "absolute left-0 top-full z-40 mt-2 w-72 overflow-hidden rounded-2xl border border-border/80 bg-background/95 p-0 shadow-xl backdrop-blur",
-            "animate-in fade-in-0 zoom-in-95 duration-150",
+            "origin-top-left animate-in fade-in-0 zoom-in-95 duration-150",
           )}
         >
           <div className="border-b border-border/70 bg-gradient-to-b from-accent/60 to-background px-3 py-3">
