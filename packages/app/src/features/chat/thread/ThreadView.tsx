@@ -793,7 +793,7 @@ export const ThreadView = forwardRef<ThreadViewHandle, ThreadViewProps>(
                   <li key={block.key} className="list-none px-3 py-4">
                     <div className="flex items-center gap-4">
                       <div className="h-px flex-1 bg-border" />
-                      <span className="rounded-full bg-accent px-3 py-1 text-[11px] font-semibold tracking-wide text-muted-foreground/60 uppercase">
+                      <span className="text-[12px] font-medium text-muted-foreground">
                         {block.label}
                       </span>
                       <div className="h-px flex-1 bg-border" />

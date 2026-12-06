@@ -185,7 +185,7 @@ function ToolbarIconBtn({
       type="button"
       onMouseDown={(event) => event.preventDefault()}
       onClick={onClick}
-      className="flex size-8 items-center justify-center rounded-md text-muted-foreground/65 transition-colors hover:bg-accent hover:text-foreground"
+      className="flex size-8 items-center justify-center rounded-md text-muted-foreground/65 transition-colors hover:bg-accent hover:text-foreground active:bg-border"
       aria-label={label}
     >
       <Icon className="size-4" />
