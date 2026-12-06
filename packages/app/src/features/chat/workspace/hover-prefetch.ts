@@ -1,7 +1,7 @@
 import { preloadConversationThread } from "@better-teams/app/features/chat/thread/preload";
 import { teamsKeys } from "@better-teams/app/services/teams/query-keys";
 import type { QueryClient } from "@tanstack/react-query";
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
 
 export function useConversationHoverPrefetch({
   activeTenantId,
@@ -18,8 +18,10 @@ export function useConversationHoverPrefetch({
   handleHoverConversationEnd: (conversationId: string) => void;
 } {
   const hoverPrefetchTimeoutsRef = useRef<Record<string, number>>({});
-  const activeConversationIdRef = useRef<string | null>(null);
-  activeConversationIdRef.current = activeConversationId;
+  const activeConversationIdRef = useRef<string | null>(activeConversationId);
+  useLayoutEffect(() => {
+    activeConversationIdRef.current = activeConversationId;
+  }, [activeConversationId]);
 
   useEffect(
     () => () => {

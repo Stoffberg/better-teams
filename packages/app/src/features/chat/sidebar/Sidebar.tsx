@@ -31,6 +31,7 @@ import React, {
   useCallback,
   useDeferredValue,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -445,8 +446,10 @@ export function Sidebar({
     }
     return { items, favoriteCount };
   }, [allSidebarItems, deferredQuery]);
-  activeConversationIdRef.current = activeConversationId;
-  filteredItemsRef.current = filteredSidebarItems.items;
+  useLayoutEffect(() => {
+    activeConversationIdRef.current = activeConversationId;
+    filteredItemsRef.current = filteredSidebarItems.items;
+  }, [activeConversationId, filteredSidebarItems.items]);
 
   const openConversation = useCallback(
     (

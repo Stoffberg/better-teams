@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 
 const RESUME_COOLDOWN_MS = 3_000;
 
@@ -25,10 +25,10 @@ export function useDocumentVisibility(): boolean {
 export function useResumeCooldown(delayMs = RESUME_COOLDOWN_MS): boolean {
   const documentVisible = useDocumentVisibility();
   const [resumeReady, setResumeReady] = useState(documentVisible);
-  const previousVisibleRef = useRef(documentVisible);
+  const [previousVisible, setPreviousVisible] = useState(documentVisible);
 
-  if (previousVisibleRef.current !== documentVisible) {
-    previousVisibleRef.current = documentVisible;
+  if (previousVisible !== documentVisible) {
+    setPreviousVisible(documentVisible);
     if (!documentVisible && resumeReady) {
       setResumeReady(false);
     }
