@@ -4,9 +4,6 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vitest/config";
 
 export default defineConfig({
-  define: {
-    "import.meta.env.VITE_ELECTRON_MAIN": JSON.stringify(false),
-  },
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
