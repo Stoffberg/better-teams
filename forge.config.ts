@@ -7,7 +7,7 @@ import { VitePlugin } from "@electron-forge/plugin-vite";
 
 const require = createRequire(import.meta.url);
 
-const nativeRuntimeModules = ["better-sqlite3", "bindings", "file-uri-to-path"];
+const nativeRuntimeModules = ["better-sqlite3"];
 
 const copyNativeRuntimeModule = (moduleName: string, buildPath: string) => {
   const packageJsonPath = require.resolve(`${moduleName}/package.json`);

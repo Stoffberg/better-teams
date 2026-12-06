@@ -134,7 +134,7 @@ function createWindow(): void {
     title: "Better Teams",
     icon: resourcePath("resources/icon.png"),
     webPreferences: {
-      preload: path.join(__dirname, "preload.js"),
+      preload: path.join(__dirname, "preload.cjs"),
       contextIsolation: true,
       nodeIntegration: false,
     },
@@ -279,7 +279,7 @@ function resourcePath(relativePath: string): string {
 
 function runTokenWorker<T>(request: TokenWorkerRequest): Promise<T> {
   return new Promise((resolve, reject) => {
-    const worker = new Worker(path.join(__dirname, "token-worker.js"), {
+    const worker = new Worker(path.join(__dirname, "token-worker.cjs"), {
       workerData: request,
     });
     let settled = false;

@@ -30,6 +30,11 @@ jobs:
         with:
           ref: ${{ env.TAG_NAME }}
 
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26.14.0"
+
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2
         with:
