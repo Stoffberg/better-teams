@@ -7,13 +7,22 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      "@better-teams/app": path.resolve(__dirname, "./packages/app/src"),
-      "@better-teams/core": path.resolve(__dirname, "./packages/core/src"),
+      "@better-teams/app": path.resolve(
+        import.meta.dirname,
+        "./packages/app/src",
+      ),
+      "@better-teams/core": path.resolve(
+        import.meta.dirname,
+        "./packages/core/src",
+      ),
       "@better-teams/desktop-electron/preload": path.resolve(
-        __dirname,
+        import.meta.dirname,
         "./packages/desktop-electron/src/preload/contracts.ts",
       ),
-      "@better-teams/ui": path.resolve(__dirname, "./packages/ui/src"),
+      "@better-teams/ui": path.resolve(
+        import.meta.dirname,
+        "./packages/ui/src",
+      ),
     },
   },
   test: {
