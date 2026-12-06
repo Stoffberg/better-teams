@@ -1,7 +1,7 @@
 # Better Teams
 
-[![CI](https://github.com/Stoffberg/better-teams/actions/workflows/ci.yml/badge.svg)](https://github.com/Stoffberg/better-teams/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/Stoffberg/better-teams/actions/workflows/codeql.yml/badge.svg)](https://github.com/Stoffberg/better-teams/actions/workflows/codeql.yml)
+[![CI](https://github.com/Stoffbergie/better-teams/actions/workflows/ci.yml/badge.svg)](https://github.com/Stoffbergie/better-teams/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Stoffbergie/better-teams/actions/workflows/codeql.yml/badge.svg)](https://github.com/Stoffbergie/better-teams/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A calmer, faster Microsoft Teams desktop app with a focused custom UI.
@@ -28,6 +28,7 @@ Better Teams is currently macOS-first and expects Microsoft Teams 2 to be instal
 - macOS.
 - Microsoft Teams 2 installed and signed in.
 - Bun 1.1 or newer.
+- Node.js 22.13 or newer, which Electron Forge needs for packaging.
 - Xcode command line tools for native Electron dependencies.
 
 ## Development
@@ -81,7 +82,7 @@ Report security problems privately through GitHub Security Advisories. See [SECU
 
 ## Contributing
 
-Keep changes tight and behavior-backed. Use Bun or PNPM, not npm. Before opening a PR, run:
+Keep changes tight and behavior-backed. Use Bun, not npm. Before opening a PR, run:
 
 ```sh
 bun run verify

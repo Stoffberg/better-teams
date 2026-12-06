@@ -36,7 +36,7 @@ For Electron, auth, cache, IPC, and Teams API changes, describe the blast radius
 
 ## Project Rules
 
-- Use Bun or PNPM, not npm.
+- Use Bun, not npm.
 - Do not edit generated output.
 - Do not commit tokens, Teams cookie data, local account IDs, or private chat content.
 - Do not lower validation just to make a PR pass.
