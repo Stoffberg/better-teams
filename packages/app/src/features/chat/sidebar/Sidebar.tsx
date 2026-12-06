@@ -353,7 +353,7 @@ const DMItem = React.memo(function DMItem({
             className="flex size-5 items-center justify-center rounded-md text-[11px] font-semibold"
             style={fallback.style}
           >
-            {fallback.initials.slice(0, 1)}
+            {Array.from(fallback.initials)[0]}
           </span>
         )}
         {showPresence ? (
