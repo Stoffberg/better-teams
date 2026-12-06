@@ -350,10 +350,10 @@ const DMItem = React.memo(function DMItem({
           <span className="block size-5 rounded-md" aria-hidden />
         ) : (
           <span
-            className="flex size-5 items-center justify-center rounded-md text-[9px] font-semibold"
+            className="flex size-5 items-center justify-center rounded-md text-[11px] font-semibold"
             style={fallback.style}
           >
-            {fallback.initials}
+            {fallback.initials.slice(0, 1)}
           </span>
         )}
         {showPresence ? (
@@ -665,7 +665,7 @@ export function Sidebar({
             aria-label="Search chats"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full rounded-md border border-sidebar-border bg-sidebar-accent/50 py-1.5 pr-3 pl-8 text-[13px] text-sidebar-foreground placeholder:text-sidebar-muted outline-none transition-colors focus:border-primary/40 focus:bg-sidebar-accent"
+            className="w-full rounded-md border border-sidebar-border bg-sidebar-accent/50 py-1.5 pr-3 pl-8 text-[13px] text-sidebar-foreground placeholder:text-muted-foreground outline-none transition-colors focus:border-primary/40 focus:bg-sidebar-accent"
           />
           {query ? (
             <button
