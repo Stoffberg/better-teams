@@ -44,16 +44,9 @@ function EmptyWorkspaceState({
   subtitle: string;
 }) {
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-4">
-      <div className="flex size-20 items-center justify-center rounded-3xl bg-accent">
-        <span className="text-4xl text-muted-foreground/20">💬</span>
-      </div>
-      <div className="text-center">
-        <p className="text-[15px] font-semibold text-muted-foreground/40">
-          {title}
-        </p>
-        <p className="mt-1 text-[12px] text-muted-foreground/25">{subtitle}</p>
-      </div>
+    <div className="flex flex-1 flex-col items-center justify-center px-6 text-center">
+      <p className="text-[15px] font-semibold text-foreground">{title}</p>
+      <p className="mt-1 text-[13px] text-muted-foreground">{subtitle}</p>
     </div>
   );
 }
