@@ -170,4 +170,9 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  .message-highlight-enter {
+    animation: none !important;
+    background: oklch(0.82 0.12 285 / 0.2);
+  }
 }
